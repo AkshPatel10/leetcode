@@ -1,13 +1,13 @@
-// Last updated: 17/08/2026, 09:30:21
-class Solution {
-public:
-    int missingNumber(vector<int>& nums) {
-        sort(nums.begin(), nums.end());
-
-        for(int i = 0; i<nums.size(); i++){
-            if(nums[i] != i)
-                return i;
-        }
-    return nums.size();
-    }
-};
+// Last updated: 18/11/2026, 13:22:58
+1class Solution {
+2public:
+3    int missingNumber(vector<int>& nums) {
+4        sort(nums.begin(), nums.end());
+5
+6        for (int i = 0; i < nums.size(); i++) {
+7            if (nums[i] != i)
+8                return i;
+9        }
+10        return nums.size();
+11    }
+12};
