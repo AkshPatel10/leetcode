@@ -1,14 +1,14 @@
-// Last updated: 17/08/2026, 09:30:14
-class Solution {
-public:
-    void moveZeroes(vector<int>& nums) {
-        int j = 0;
-
-        for(int i = 0; i < nums.size(); i++){
-            if(nums[i] != 0){
-                swap(nums[i], nums[j]);
-                j++;
-            }
-        }
-    }
-};
+// Last updated: 28/11/2026, 10:24:18
+1class Solution {
+2public:
+3    void moveZeroes(vector<int>& nums) {
+4        int j = 0;
+5
+6        for (int i = 0; i < nums.size(); i++) {
+7            if (nums[i] != 0) {
+8                swap(nums[i], nums[j]);
+9                j++;
+10            }
+11        }
+12    }
+13};
